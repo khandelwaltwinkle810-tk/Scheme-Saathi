@@ -90,7 +90,7 @@ def section_title(text: str) -> None:
 def render_header(subtitle: str, badges: list[str]) -> None:
     chips = "".join(f'<span class="badge">{html.escape(b)}</span>' for b in badges)
     st.markdown(
-        f'<div class="hero"><h1>🪔 Saarthi <small>सारथी</small></h1>'
+        f'<div class="hero"><h1>🪔 Scheme Saathi <small>	स्कीम साथी</small></h1>'
         f'<p>{html.escape(subtitle)}</p>{chips}</div>',
         unsafe_allow_html=True,
     )
@@ -127,7 +127,7 @@ def handle_input(
     if not text and not action:
         return
     chosen_lang = lang_override if ui_lang() == "auto" and lang_override in ("hi", "en") else ui_lang()
-    with st.spinner(L(chosen_lang, "Saarthi is thinking...", "सारथी सोच रहा है...")):
+    with st.spinner(L(chosen_lang, "Scheme Saathi is thinking...", "सारथी सोच रहा है...")):
         state = run_turn(st.session_state.thread_id, text, chosen_lang, action, profile_override)
     if st.session_state.get("speak") and state.get("reply"):
         audio = voice.synthesize(state["reply"], state.get("language", "en"))
@@ -216,7 +216,7 @@ def render_metrics(results: list[dict[str, Any]], lang: str, has_profile: bool) 
               missing_doc_count(results) if has_profile else 0)
     st.caption(L(lang, f"Assumption: a manual eligibility interview at the counter takes about "
                  f"{COUNTER_MINUTES} min; "
-                 f"saving = that minus the measured Saarthi session time. Illustrative estimate only.",
+                 f"saving = that minus the measured Scheme Saathi session time. Illustrative estimate only.",
                  f"अनुमान: काउंटर पर हाथ से पूछताछ में लगभग {COUNTER_MINUTES} मिनट लगते हैं; बचत = उसमें "
                  f"से "
                  f"सारथी सत्र का मापा गया समय। यह केवल अनुमान है।"))
@@ -225,7 +225,7 @@ def render_metrics(results: list[dict[str, Any]], lang: str, has_profile: bool) 
 # --- sidebar ----------------------------------------------------------------
 def render_sidebar(state: dict[str, Any], lang: str) -> list[dict[str, Any]]:
     with st.sidebar:
-        st.markdown("## 🪔 Saarthi")
+        st.markdown("## 🪔 Scheme Saathi")
         st.caption(L(lang, "Welfare scheme eligibility assistant", "कल्याण योजना पात्रता सहायक"))
         st.radio("Mode / मोड़", MODES, key="mode", horizontal=True)
         st.radio("Language / भाषा", list(LANG_OPTIONS), key="lang_choice", horizontal=True)
@@ -389,7 +389,7 @@ def render_pack(state: dict[str, Any], lang: str) -> None:
     st.success(L(lang, "Your Readiness Pack is ready. Take it to your nearest e-Mitra kiosk.",
                    "आपका तैयारी पैक तैयार है। इसे नज़दीकी ई-मित्र केंद्र पर ले जाएँ।"))
     text = render_text(pack)
-    name = f"saarthi_readiness_pack_{pack['generated_on']}"
+    name = f"scheme Saathi_readiness_pack_{pack['generated_on']}"
     data = pdf_bytes(pack)
     if data:
         st.download_button(L(lang, "Download PDF", "PDF डाउनलोड करें"), data=data, file_name=f"{name}.pdf",
@@ -401,7 +401,7 @@ def render_pack(state: dict[str, Any], lang: str) -> None:
                        file_name=f"{name}.txt", mime="text/plain", width="stretch")
     with st.expander(L(lang, "Preview", "झलक")):
         st.text(text)
-    st.caption(pack["disclaimer"] + "  " + L(lang, "Saarthi does not submit applications.",
+    st.caption(pack["disclaimer"] + "  " + L(lang, "Scheme Saathi does not submit applications.",
                                             "सारथी कोई आवेदन जमा नहीं करता।"))
 
 
@@ -439,7 +439,7 @@ def operator_mode(state: dict[str, Any], results: list[dict[str, Any]], lang: st
     profile = state.get("profile") or {}
     render_header("e-Mitra Operator View - a verified data sheet to type from, in portal order.",
                   ["Masked Aadhaar / bank", "Editable before copying", "No auto-submission"])
-    st.caption("Saarthi does not submit anything - apply on the official portal with the citizen present "
+    st.caption("Schme Saathi does not submit anything - apply on the official portal with the citizen present "
                "and their "
                "consent (Aadhaar OTP). Aadhaar / bank numbers are shown masked; take them from the "
                "original cards.")
