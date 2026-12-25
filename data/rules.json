@@ -7,7 +7,7 @@
   ],
   "questions": {
     "intro": {
-      "en": "Namaste! I'm Saarthi. Tell me a little about yourself - your age, where you live, what work you do and your family's yearly income.",
+      "en": "Namaste! I'm Scheme Saathi. Tell me a little about yourself - your age, where you live, what work you do and your family's yearly income.",
       "hi": "नमस्ते! मैं सारथी हूँ। अपने बारे में थोड़ा बताइए - आपकी उम्र, आप कहाँ रहते हैं, क्या काम करते हैं और परिवार की सालाना आय कितनी है?"
     },
     "state": {"en": "Which state and district do you live in?", "hi": "आप किस राज्य और जिले में रहते हैं?"},
