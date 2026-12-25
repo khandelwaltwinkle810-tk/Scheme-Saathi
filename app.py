@@ -1,6 +1,6 @@
-"""Saarthi - Streamlit UI. Run: streamlit run app.py
+"""Scheme saathi - Streamlit UI. Run: streamlit run app.py
 
-Saarthi is a preparation layer: it never submits anything to a government portal.
+Scheme saathi is a preparation layer: it never submits anything to a government portal.
 The citizen takes the Readiness Pack to an e-Mitra kiosk, where the operator applies
 with the citizen's consent (Aadhaar OTP etc.).
 """
@@ -40,7 +40,8 @@ LANG_OPTIONS = {"Auto": "auto", "हिन्दी": "hi", "English": "en"}
 MODES = ["Citizen", "e-Mitra Operator"]
 SESSION_KEYS = ("thread_id", "started_at", "audio", "last_audio_idx", "last_mic_id", "pdf_cache")
 
-st.set_page_config(page_title="Saarthi - सारथी", page_icon="🪔", layout="wide")
+
+st.set_page_config(page_title="Scheme Saathi", page_icon="🪔", layout="wide")
 
 CSS = """
 <style>

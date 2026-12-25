@@ -1,8 +1,8 @@
-# Saarthi (सारथी) — Bilingual AI Preparation Assistant for Welfare Schemes & e-Mitra
+# Scheme Saathi (स्कीम साथी) — Bilingual AI Preparation Assistant for Welfare Schemes & e-Mitra
 
-> **Pitch in one sentence:** Saarthi is a voice-first, bilingual (**Hindi & English**) AI assistant that interviews citizens, checks welfare-scheme eligibility using a **deterministic rules engine** (never an LLM guess), explains results with **cited official documents (RAG)**, protects **Aadhaar/bank privacy**, and generates a **bilingual Readiness Pack PDF + e-Mitra Operator QR sheet**.
+> **Pitch in one sentence:** Scheme Saathi is a voice-first, bilingual (**Hindi & English**) AI assistant that interviews citizens, checks welfare-scheme eligibility using a **deterministic rules engine** (never an LLM guess), explains results with **cited official documents (RAG)**, protects **Aadhaar/bank privacy**, and generates a **bilingual Readiness Pack PDF + e-Mitra Operator QR sheet**.
 
-> **Safety & Compliance Boundary:** Saarthi is strictly a **preparation layer**—it **never** submits applications to government portals. Citizens take their Readiness Pack and original documents to an e-Mitra kiosk, where the operator submits the application with the citizen's live consent (Aadhaar OTP).
+> **Safety & Compliance Boundary:** Scheme Saathi is strictly a **preparation layer**—it **never** submits applications to government portals. Citizens take their Readiness Pack and original documents to an e-Mitra kiosk, where the operator submits the application with the citizen's live consent (Aadhaar OTP).
 
 ---
 
@@ -12,9 +12,9 @@
 - Citizens often visit e-Mitra kiosks without knowing which welfare schemes they qualify for or which documents are missing—wasting hours in queues and making repeated trips.
 - Pure LLM chatbots hallucinate eligibility rules, expose sensitive Aadhaar/bank numbers, struggle with Hindi voice/mixed-language input, and don't help the e-Mitra operator at the counter.
 
-### How Saarthi Solves It
+### How Scheme Saathi Solves It
 1. **Zero Hallucinated Eligibility:** A **deterministic rules engine** (`eligibility/rules.py` + `data/rules.json`) decides `eligible`, `maybe`, or `not_eligible`. The LLM **only** extracts facts, translates/explains rules, and answers Q&A.
-2. **Voice-First Hindi & English:** Citizens can speak or type in **Hindi, Hinglish, or English** (`Auto`, `हिन्दी`, `English`). Saarthi replies and speaks back in the **same language**.
+2. **Voice-First Hindi & English:** Citizens can speak or type in **Hindi, Hinglish, or English** (`Auto`, `हिन्दी`, `English`). Scheme Saathi replies and speaks back in the **same language**.
 3. **Privacy-by-Design:** Full Aadhaar and bank account numbers are masked (`XXXX XXXX 1234`) **before** entering agent state, logs, caches, or LLM prompts.
 4. **Two-Sided Workflow (Citizen + e-Mitra Operator):**
    - **Citizen Mode:** Conversational interview → scheme cards with `[S#]` citations → editable review → **bilingual (Hindi + English) PDF**, `.txt`, and WhatsApp share.
@@ -25,7 +25,7 @@
 
 ## 2. Technology Stack & How Each Component Works
 
-| Layer | Technology | How It Works in Saarthi |
+| Layer | Technology | How It Works in Scheme Saathi |
 | :--- | :--- | :--- |
 | **Frontend UI & Theming** | **Streamlit** (`app.py`, `.streamlit/config.toml`) | Two-mode (`Citizen` / `e-Mitra Operator`) responsive UI with custom light theme (`#1d6fa3` primary, `#f6f8fb` background), tabbed scheme/review/pack panels, and `st.data_editor` for live profile corrections. |
 | **Agent Orchestration** | **LangGraph** (`StateGraph` + `MemorySaver`, `agent/graph.py`) | Stateful multi-turn workflow with per-thread memory (`thread_id`) and a built-in `MiniGraph` fallback if `langgraph` is absent. |
@@ -51,17 +51,17 @@ app.py (Streamlit UI)
   └─ Text ───────► privacy.mask_sensitive() [Masks Aadhaar / bank numbers -> last 4 digits]
                       │
                       ▼
-               agent/graph.py (LangGraph StateGraph / MiniGraph)
-                 ├─ 1. detect_language   ──► Auto-detects Hindi/Hinglish/English or uses UI/STT hint
-                 ├─ 2. extract_profile   ──► Heuristics first + LLM JSON fallback (when needed)
-                 ├─ 3. decide_next       ──► Rules engine picks highest-priority unknown field
-                 │     ├─► ask_question  ──► Asks next question in citizen's language
-                 │     └─► check_eligibility (deterministic) ──► explain (ChromaDB RAG + [S#] citations)
-                 ├─ 4. review_profile    ──► Citizen confirms or edits facts in Review tab
-                 └─ 5. generate_readiness_pack ──► Bilingual Hindi + English PDF, .txt, WhatsApp, Operator QR
+                agent/graph.py (LangGraph StateGraph / MiniGraph)
+                  ├─ 1. detect_language   ──► Auto-detects Hindi/Hinglish/English or uses UI/STT hint
+                  ├─ 2. extract_profile   ──► Heuristics first + LLM JSON fallback (when needed)
+                  ├─ 3. decide_next       ──► Rules engine picks highest-priority unknown field
+                  │     ├─► ask_question  ──► Asks next question in citizen's language
+                  │     └─► check_eligibility (deterministic) ──► explain (ChromaDB RAG + [S#] citations)
+                  ├─ 4. review_profile    ──► Citizen confirms or edits facts in Review tab
+                  └─ 5. generate_readiness_pack ──► Bilingual Hindi + English PDF, .txt, WhatsApp, Operator QR
                       │
                       ▼
-               voice.synthesize() [Optional talk-back via gTTS / pyttsx3]
+                voice.synthesize() [Optional talk-back via gTTS / pyttsx3]
 ```
 
 ---
@@ -72,7 +72,7 @@ app.py (Streamlit UI)
    - Speak or type in **Hindi** (e.g., *"मेरी उम्र 40 साल है और मैं जयपुर राजस्थान से किसान हूँ"*) or **English**.
    - Point out the **Your profile** sidebar updating live and **Schemes** tab showing deterministic eligibility (`Eligible` / `Maybe` / `Not Eligible`).
 2. **Privacy Protection:**
-   - Type a 12-digit number—show that Saarthi masks it immediately (`XXXX XXXX 1234`) and reminds the citizen not to share full numbers.
+   - Type a 12-digit number—show that Scheme Saathi masks it immediately (`XXXX XXXX 1234`) and reminds the citizen not to share full numbers.
 3. **Explainability & Citations (RAG):**
    - Once interview questions finish, open **"Why? (with sources)"** on any scheme card to show `[S1]`/`[S2]` citations from `data/schemes/*.md`.
 4. **Review & Bilingual Readiness Pack:**
@@ -126,3 +126,8 @@ app.py (Streamlit UI)
 # Optional: Run the CLI demo personas
 .\.venv\Scripts\python.exe demo\run_demo.py
 ```
+
+
+
+
+
