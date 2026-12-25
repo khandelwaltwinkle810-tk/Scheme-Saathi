@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local caches
+data/llm_cache.json
+.DS_Store
+Thumbs.db

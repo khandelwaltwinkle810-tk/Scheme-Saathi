@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "note": "Generic guidance only. Offices, fees and procedures differ by district — every entry must be verified with the concerned department. No URLs or phone numbers are listed on purpose.",
+  "verify_label": {"en": "Verify with the department", "hi": "विभाग से पुष्टि करें"},
+  "documents": {
+    "aadhaar": {
+      "where": {"en": "Aadhaar enrolment / update centre (many bank branches, post offices and e-Mitra kiosks offer this).", "hi": "आधार नामांकन / अपडेट केंद्र (कई बैंक शाखाओं, डाकघरों और ई-मित्र पर उपलब्ध)।"},
+      "verify_with_department": true
+    },
+    "jan_aadhaar": {
+      "where": {"en": "Jan Aadhaar enrolment at an e-Mitra kiosk, or ask at your Gram Panchayat / ward office.", "hi": "ई-मित्र कियोस्क पर जन आधार नामांकन, या ग्राम पंचायत / वार्ड कार्यालय में पूछें।"},
+      "verify_with_department": true
+    },
+    "ration_card": {
+      "where": {"en": "Food & Civil Supplies (Rasad) office at the tehsil / block level; applications are often accepted through e-Mitra.", "hi": "तहसील / ब्लॉक स्तर का खाद्य एवं नागरिक आपूर्ति (रसद) कार्यालय; आवेदन अक्सर ई-मित्र से भी होता है।"},
+      "verify_with_department": true
+    },
+    "bank_passbook": {
+      "where": {"en": "Any bank branch or bank correspondent (Bank Mitra) — open a savings account (e.g. a zero-balance Jan Dhan account) with Aadhaar.", "hi": "किसी भी बैंक शाखा या बैंक मित्र से आधार के साथ बचत खाता (जैसे शून्य बैलेंस जन धन खाता) खुलवाएँ।"},
+      "verify_with_department": true
+    },
+    "land_record": {
+      "where": {"en": "Copy of Jamabandi from the Patwari / Tehsil office; certified copies are also commonly issued through e-Mitra.", "hi": "पटवारी / तहसील कार्यालय से जमाबंदी की नकल; प्रमाणित प्रति आमतौर पर ई-मित्र से भी मिलती है।"},
+      "verify_with_department": true
+    },
+    "income_certificate": {
+      "where": {"en": "Apply through e-Mitra or the Tehsil office; it is issued by the Tehsildar after verification.", "hi": "ई-मित्र या तहसील कार्यालय से आवेदन करें; सत्यापन के बाद तहसीलदार जारी करते हैं।"},
+      "verify_with_department": true
+    },
+    "death_certificate": {
+      "where": {"en": "Registrar of Births & Deaths — Gram Panchayat (rural) or municipal office (urban); also through e-Mitra.", "hi": "जन्म-मृत्यु रजिस्ट्रार — ग्राम पंचायत (ग्रामीण) या नगर पालिका (शहरी); ई-मित्र से भी।"},
+      "verify_with_department": true
+    },
+    "divorce_proof": {
+      "where": {"en": "Certified copy of the court decree from the family court; for abandonment, ask the department which affidavit / certificate it accepts.", "hi": "फैमिली कोर्ट से तलाक डिक्री की प्रमाणित प्रति; परित्याग के लिए विभाग से पूछें कि कौन सा शपथ पत्र / प्रमाण पत्र मान्य है।"},
+      "verify_with_department": true
+    },
+    "age_proof": {
+      "where": {"en": "Birth certificate (Registrar of Births & Deaths), school leaving certificate, or voter ID card.", "hi": "जन्म प्रमाण पत्र (जन्म-मृत्यु रजिस्ट्रार), स्कूल छोड़ने का प्रमाण पत्र, या मतदाता पहचान पत्र।"},
+      "verify_with_department": true
+    },
+    "disability_certificate": {
+      "where": {"en": "Medical board at the district hospital (UDID disability certificate); camps are sometimes held at block level.", "hi": "जिला अस्पताल का मेडिकल बोर्ड (UDID दिव्यांगता प्रमाण पत्र); कभी-कभी ब्लॉक स्तर पर शिविर लगते हैं।"},
+      "verify_with_department": true
+    },
+    "school_certificate": {
+      "where": {"en": "The child's school principal, or the Anganwadi worker for younger children.", "hi": "बच्चे के स्कूल के प्रधानाचार्य, या छोटे बच्चों के लिए आंगनवाड़ी कार्यकर्ता।"},
+      "verify_with_department": true
+    },
+    "mobile": {
+      "where": {"en": "Link your mobile number to Aadhaar at an Aadhaar enrolment / update centre.", "hi": "आधार नामांकन / अपडेट केंद्र पर अपना मोबाइल नंबर आधार से जुड़वाएँ।"},
+      "verify_with_department": true
+    }
+  },
+  "apply_at": {
+    "pm_kisan": {
+      "where": {"en": "e-Mitra kiosk / Common Service Centre (CSC), or the Patwari / agriculture department office.", "hi": "ई-मित्र कियोस्क / कॉमन सर्विस सेंटर (CSC), या पटवारी / कृषि विभाग कार्यालय।"},
+      "verify_with_department": true
+    },
+    "pm_jay": {
+      "where": {"en": "e-Mitra kiosk / CSC, or the Ayushman Mitra help desk at an empanelled hospital (for the Ayushman card).", "hi": "ई-मित्र कियोस्क / CSC, या सूचीबद्ध अस्पताल का आयुष्मान मित्र हेल्प डेस्क (आयुष्मान कार्ड के लिए)।"},
+      "verify_with_department": true
+    },
+    "chiranjeevi": {
+      "where": {"en": "e-Mitra kiosk using your Jan Aadhaar.", "hi": "जन आधार के साथ ई-मित्र कियोस्क।"},
+      "verify_with_department": true
+    },
+    "palanhar": {
+      "where": {"en": "e-Mitra kiosk; the application is processed by the Social Justice & Empowerment department.", "hi": "ई-मित्र कियोस्क; आवेदन पर सामाजिक न्याय एवं अधिकारिता विभाग कार्रवाई करता है।"},
+      "verify_with_department": true
+    },
+    "jan_aadhaar_pension": {
+      "where": {"en": "e-Mitra kiosk, or the Block Development Office / municipal office (Social Justice & Empowerment department).", "hi": "ई-मित्र कियोस्क, या ब्लॉक विकास कार्यालय / नगर पालिका (सामाजिक न्याय एवं अधिकारिता विभाग)।"},
+      "verify_with_department": true
+    }
+  }
+}

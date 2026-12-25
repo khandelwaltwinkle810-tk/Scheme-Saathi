@@ -1,0 +1,16 @@
+# Saarthi - all free / open-source packages (no paid services required)
+streamlit>=1.36
+langgraph>=0.2
+google-generativeai>=0.8   # Gemini free tier SDK (Apache-2.0)
+requests>=2.31             # Groq (free tier) + Ollama (local) over HTTP
+python-dotenv>=1.0
+sentence-transformers>=3.0 # local multilingual embeddings
+chromadb>=0.5              # local persistent vector store
+faster-whisper>=1.0        # local speech-to-text (CPU)
+streamlit-mic-recorder>=0.0.8 # mic capture + browser SpeechRecognition fallback
+gTTS>=2.5                  # text-to-speech (Hindi + English, needs internet)
+pyttsx3>=2.90              # offline text-to-speech fallback (OS voices)
+PyMuPDF>=1.24              # Readiness Pack PDF (HTML Story + bundled Noto fonts)
+qrcode[pil]>=7.4           # QR code for the e-Mitra Operator View
+pandas>=2.1
+av>=11, <19

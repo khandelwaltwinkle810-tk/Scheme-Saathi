@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "field_priority": [
+    "state", "age", "occupation", "income_annual", "marital_status", "gender",
+    "land_acres", "has_jan_aadhaar", "bpl", "children_count", "caring_for_orphan",
+    "disability", "category", "is_income_tax_payer", "is_govt_employee"
+  ],
+  "questions": {
+    "intro": {
+      "en": "Namaste! I'm Saarthi. Tell me a little about yourself - your age, where you live, what work you do and your family's yearly income.",
+      "hi": "नमस्ते! मैं सारथी हूँ। अपने बारे में थोड़ा बताइए - आपकी उम्र, आप कहाँ रहते हैं, क्या काम करते हैं और परिवार की सालाना आय कितनी है?"
+    },
+    "state": {"en": "Which state and district do you live in?", "hi": "आप किस राज्य और जिले में रहते हैं?"},
+    "age": {"en": "How old are you?", "hi": "आपकी उम्र कितनी है?"},
+    "occupation": {"en": "What work do you do (e.g. farming, daily-wage labour, homemaker)?", "hi": "आप क्या काम करते हैं (जैसे खेती, मजदूरी, गृहिणी)?"},
+    "income_annual": {"en": "What is your family's total yearly income (approx.)?", "hi": "आपके परिवार की कुल सालाना आय लगभग कितनी है?"},
+    "marital_status": {"en": "What is your marital status - married, widow(er), divorced, or single?", "hi": "आपकी वैवाहिक स्थिति क्या है - शादीशुदा, विधवा/विधुर, तलाकशुदा या अविवाहित?"},
+    "gender": {"en": "Are you male or female?", "hi": "आप पुरुष हैं या महिला?"},
+    "land_acres": {"en": "How much farm land do you own (in bigha or acres)?", "hi": "आपके पास कितनी खेती की जमीन है (बीघा या एकड़ में)?"},
+    "has_jan_aadhaar": {"en": "Does your family have a Jan Aadhaar card?", "hi": "क्या आपके परिवार का जन आधार कार्ड बना हुआ है?"},
+    "bpl": {"en": "Do you have a BPL or NFSA (food security) ration card?", "hi": "क्या आपके पास बीपीएल या खाद्य सुरक्षा (NFSA) वाला राशन कार्ड है?"},
+    "children_count": {"en": "How many children under 18 do you have?", "hi": "आपके 18 साल से कम उम्र के कितने बच्चे हैं?"},
+    "caring_for_orphan": {"en": "Are you looking after an orphaned child?", "hi": "क्या आप किसी अनाथ बच्चे की देखभाल कर रहे हैं?"},
+    "disability": {"en": "Do you have a disability of 40% or more?", "hi": "क्या आप 40% या उससे अधिक दिव्यांग हैं?"},
+    "category": {"en": "Which social category do you belong to - General, OBC, SC or ST?", "hi": "आप किस वर्ग से हैं - सामान्य, ओबीसी, एससी या एसटी?"},
+    "is_income_tax_payer": {"en": "Does anyone in your family pay income tax?", "hi": "क्या परिवार में कोई इनकम टैक्स भरता है?"},
+    "is_govt_employee": {"en": "Is anyone in your family a government employee or government pensioner?", "hi": "क्या परिवार में कोई सरकारी कर्मचारी या सरकारी पेंशनर है?"},
+    "documents": {"en": "Which of these documents do you have? {docs}", "hi": "इनमें से कौन-कौन से दस्तावेज़ आपके पास हैं? {docs}"}
+  },
+  "field_labels": {
+    "name": {"en": "Name", "hi": "नाम"},
+    "age": {"en": "Age", "hi": "उम्र"},
+    "gender": {"en": "Gender", "hi": "लिंग"},
+    "income_annual": {"en": "Annual income (₹)", "hi": "सालाना आय (₹)"},
+    "occupation": {"en": "Occupation", "hi": "व्यवसाय"},
+    "land_acres": {"en": "Land (acres)", "hi": "जमीन (एकड़)"},
+    "category": {"en": "Category", "hi": "वर्ग"},
+    "state": {"en": "State", "hi": "राज्य"},
+    "district": {"en": "District", "hi": "जिला"},
+    "family_size": {"en": "Family size", "hi": "परिवार के सदस्य"},
+    "children_count": {"en": "Children (<18)", "hi": "बच्चे (18 से कम)"},
+    "marital_status": {"en": "Marital status", "hi": "वैवाहिक स्थिति"},
+    "bpl": {"en": "BPL / NFSA card", "hi": "बीपीएल / NFSA कार्ड"},
+    "has_jan_aadhaar": {"en": "Jan Aadhaar", "hi": "जन आधार"},
+    "is_income_tax_payer": {"en": "Income-tax payer", "hi": "आयकर दाता"},
+    "is_govt_employee": {"en": "Govt. employee", "hi": "सरकारी कर्मचारी"},
+    "disability": {"en": "Disability (40%+)", "hi": "दिव्यांगता (40%+)"},
+    "caring_for_orphan": {"en": "Caring for orphan", "hi": "अनाथ बच्चे की देखभाल"},
+    "documents": {"en": "Documents", "hi": "दस्तावेज़"}
+  },
+  "value_labels": {
+    "hi": {
+      "male": "पुरुष", "female": "महिला", "other": "अन्य",
+      "farmer": "किसान", "labourer": "मजदूर", "contract_worker": "संविदा कर्मी",
+      "domestic_worker": "घरेलू कामगार", "street_vendor": "रेहड़ी/ठेला",
+      "govt_employee": "सरकारी कर्मचारी", "salaried": "नौकरीपेशा",
+      "self_employed": "स्वरोजगार", "homemaker": "गृहिणी", "student": "छात्र",
+      "unemployed": "बेरोजगार", "retired": "सेवानिवृत्त",
+      "married": "शादीशुदा", "single": "अविवाहित", "widow": "विधवा/विधुर",
+      "divorced": "तलाकशुदा", "abandoned": "परित्यक्ता",
+      "general": "सामान्य", "obc": "ओबीसी", "sc": "एससी", "st": "एसटी",
+      "true": "हाँ", "false": "नहीं", "rajasthan": "राजस्थान"
+    },
+    "en": {
+      "contract_worker": "Contract worker", "domestic_worker": "Domestic worker",
+      "street_vendor": "Street vendor", "govt_employee": "Govt. employee",
+      "self_employed": "Self-employed", "obc": "OBC", "sc": "SC", "st": "ST",
+      "true": "Yes", "false": "No"
+    }
+  },
+  "status_labels": {
+    "eligible": {"en": "Eligible", "hi": "पात्र"},
+    "maybe": {"en": "Maybe - need info", "hi": "शायद - जानकारी चाहिए"},
+    "not_eligible": {"en": "Not eligible", "hi": "पात्र नहीं"}
+  },
+  "documents_catalog": {
+    "aadhaar": {"en": "Aadhaar card", "hi": "आधार कार्ड"},
+    "jan_aadhaar": {"en": "Jan Aadhaar card", "hi": "जन आधार कार्ड"},
+    "ration_card": {"en": "BPL/NFSA ration card", "hi": "बीपीएल/NFSA राशन कार्ड"},
+    "bank_passbook": {"en": "Bank passbook", "hi": "बैंक पासबुक"},
+    "land_record": {"en": "Land record (Jamabandi)", "hi": "जमीन का रिकॉर्ड (जमाबंदी)"},
+    "income_certificate": {"en": "Income certificate", "hi": "आय प्रमाण पत्र"},
+    "death_certificate": {"en": "Husband's/parent's death certificate", "hi": "पति/माता-पिता का मृत्यु प्रमाण पत्र"},
+    "divorce_proof": {"en": "Divorce decree / abandonment proof", "hi": "तलाक/परित्याग का प्रमाण"},
+    "age_proof": {"en": "Age proof", "hi": "आयु प्रमाण"},
+    "disability_certificate": {"en": "Disability certificate", "hi": "दिव्यांगता प्रमाण पत्र"},
+    "school_certificate": {"en": "Child's school/Anganwadi certificate", "hi": "बच्चे का स्कूल/आंगनवाड़ी प्रमाण पत्र"},
+    "mobile": {"en": "Mobile number linked to Aadhaar", "hi": "आधार से जुड़ा मोबाइल नंबर"}
+  },
+  "schemes": [
+    {
+      "id": "pm_kisan",
+      "name": {"en": "PM Kisan Samman Nidhi", "hi": "पीएम किसान सम्मान निधि"},
+      "benefit": {"en": "₹6,000/year in 3 instalments", "hi": "₹6,000 प्रति वर्ष, 3 किस्तों में"},
+      "source": "pm_kisan.md",
+      "criteria": [
+        {"field": "occupation", "op": "==", "value": "farmer", "label": {"en": "is a farmer", "hi": "किसान हैं"}},
+        {"field": "land_acres", "op": ">", "value": 0, "label": {"en": "owns cultivable land", "hi": "खेती की जमीन के मालिक हैं"}},
+        {"field": "is_income_tax_payer", "op": "==", "value": false, "label": {"en": "no income-tax payer in family", "hi": "परिवार में कोई आयकर दाता नहीं"}},
+        {"field": "is_govt_employee", "op": "==", "value": false, "label": {"en": "not a government employee/pensioner", "hi": "सरकारी कर्मचारी/पेंशनर नहीं"}}
+      ],
+      "documents": [
+        {"id": "aadhaar"}, {"id": "land_record"}, {"id": "bank_passbook"}, {"id": "mobile"}
+      ]
+    },
+    {
+      "id": "pm_jay",
+      "name": {"en": "Ayushman Bharat PM-JAY", "hi": "आयुष्मान भारत PM-JAY"},
+      "benefit": {"en": "₹5 lakh/family/year cashless health cover", "hi": "₹5 लाख प्रति परिवार प्रति वर्ष मुफ्त इलाज"},
+      "source": "pm_jay.md",
+      "criteria": [
+        {
+          "any": [
+            {"field": "bpl", "op": "==", "value": true, "label": {"en": "holds a BPL/NFSA ration card", "hi": "बीपीएल/NFSA राशन कार्ड है"}},
+            {"field": "age", "op": ">=", "value": 70, "label": {"en": "aged 70 or above", "hi": "उम्र 70 वर्ष या अधिक"}},
+            {"field": "occupation", "op": "in", "value": ["labourer", "contract_worker", "domestic_worker", "street_vendor"], "label": {"en": "works in a listed occupational category (labour/vendor/domestic)", "hi": "सूचीबद्ध व्यवसाय (मजदूरी/ठेला/घरेलू काम)"}},
+            {
+              "all": [
+                {"field": "category", "op": "in", "value": ["sc", "st"], "label": {"en": "SC/ST household", "hi": "एससी/एसटी परिवार"}},
+                {"field": "income_annual", "op": "<=", "value": 100000, "label": {"en": "income up to ₹1 lakh", "hi": "आय ₹1 लाख तक"}}
+              ],
+              "label": {"en": "low-income SC/ST household", "hi": "कम आय वाला एससी/एसटी परिवार"}
+            }
+          ],
+          "label": {"en": "belongs to a PM-JAY eligible group", "hi": "PM-JAY पात्र समूह में आते हैं"}
+        }
+      ],
+      "documents": [
+        {"id": "aadhaar"},
+        {"id": "ration_card", "when": {"field": "bpl", "op": "==", "value": true}},
+        {"id": "mobile"}
+      ]
+    },
+    {
+      "id": "chiranjeevi",
+      "name": {"en": "Chiranjeevi / MAA Health Insurance (free category)", "hi": "चिरंजीवी / मां स्वास्थ्य बीमा (निःशुल्क श्रेणी)"},
+      "benefit": {"en": "₹25 lakh/family/year cashless treatment", "hi": "₹25 लाख प्रति परिवार प्रति वर्ष मुफ्त इलाज"},
+      "source": "chiranjeevi.md",
+      "criteria": [
+        {"field": "state", "op": "==", "value": "rajasthan", "label": {"en": "resident of Rajasthan", "hi": "राजस्थान के निवासी"}},
+        {"field": "has_jan_aadhaar", "op": "==", "value": true, "label": {"en": "has a Jan Aadhaar card", "hi": "जन आधार कार्ड है"}},
+        {
+          "any": [
+            {"field": "bpl", "op": "==", "value": true, "label": {"en": "NFSA/BPL family", "hi": "NFSA/बीपीएल परिवार"}},
+            {
+              "all": [
+                {"field": "occupation", "op": "==", "value": "farmer", "label": {"en": "farmer", "hi": "किसान"}},
+                {"field": "land_acres", "op": "<=", "value": 5, "label": {"en": "land up to 5 acres (2 ha)", "hi": "5 एकड़ (2 हेक्टेयर) तक जमीन"}}
+              ],
+              "label": {"en": "small/marginal farmer", "hi": "लघु/सीमांत किसान"}
+            },
+            {"field": "occupation", "op": "==", "value": "contract_worker", "label": {"en": "contractual worker", "hi": "संविदा कर्मी"}}
+          ],
+          "label": {"en": "belongs to a free-enrolment category", "hi": "निःशुल्क श्रेणी में आते हैं"}
+        }
+      ],
+      "documents": [
+        {"id": "jan_aadhaar"}, {"id": "aadhaar"},
+        {"id": "ration_card", "when": {"field": "bpl", "op": "==", "value": true}},
+        {"id": "land_record", "when": {"field": "occupation", "op": "==", "value": "farmer"}},
+        {"id": "mobile"}
+      ]
+    },
+    {
+      "id": "palanhar",
+      "name": {"en": "Palanhar Yojana", "hi": "पालनहार योजना"},
+      "benefit": {"en": "₹750-2,500/month per child + ₹2,500/year", "hi": "प्रति बच्चा ₹750-2,500 मासिक + ₹2,500 वार्षिक"},
+      "source": "palanhar.md",
+      "criteria": [
+        {"field": "state", "op": "==", "value": "rajasthan", "label": {"en": "resident of Rajasthan", "hi": "राजस्थान के निवासी"}},
+        {"field": "income_annual", "op": "<=", "value": 120000, "label": {"en": "family income up to ₹1.2 lakh", "hi": "पारिवारिक आय ₹1.2 लाख तक"}},
+        {"field": "children_count", "op": ">=", "value": 1, "label": {"en": "has at least one child under 18", "hi": "18 साल से कम उम्र का कम से कम एक बच्चा"}},
+        {
+          "any": [
+            {"field": "marital_status", "op": "in", "value": ["widow", "divorced", "abandoned"], "label": {"en": "child of a widowed/divorced/abandoned mother", "hi": "विधवा/तलाकशुदा/परित्यक्ता माता का बच्चा"}},
+            {"field": "caring_for_orphan", "op": "==", "value": true, "label": {"en": "caring for an orphan", "hi": "अनाथ बच्चे की देखभाल"}},
+            {"field": "disability", "op": "==", "value": true, "label": {"en": "parent with 40%+ disability", "hi": "40%+ दिव्यांग माता/पिता"}}
+          ],
+          "label": {"en": "child is in a Palanhar category", "hi": "बच्चा पालनहार श्रेणी में है"}
+        }
+      ],
+      "documents": [
+        {"id": "jan_aadhaar"}, {"id": "aadhaar"},
+        {"id": "death_certificate", "when": {"any": [{"field": "marital_status", "op": "==", "value": "widow"}, {"field": "caring_for_orphan", "op": "==", "value": true}]}},
+        {"id": "divorce_proof", "when": {"field": "marital_status", "op": "in", "value": ["divorced", "abandoned"]}},
+        {"id": "disability_certificate", "when": {"field": "disability", "op": "==", "value": true}},
+        {"id": "income_certificate"}, {"id": "school_certificate"}, {"id": "bank_passbook"}
+      ]
+    },
+    {
+      "id": "jan_aadhaar_pension",
+      "name": {"en": "Jan Aadhaar-linked Social Security Pension", "hi": "जन आधार से जुड़ी सामाजिक सुरक्षा पेंशन"},
+      "benefit": {"en": "₹1,150/month pension via DBT", "hi": "₹1,150 मासिक पेंशन (DBT)"},
+      "source": "jan_aadhaar_pension.md",
+      "criteria": [
+        {"field": "state", "op": "==", "value": "rajasthan", "label": {"en": "resident of Rajasthan", "hi": "राजस्थान के निवासी"}},
+        {"field": "has_jan_aadhaar", "op": "==", "value": true, "label": {"en": "has a Jan Aadhaar card", "hi": "जन आधार कार्ड है"}},
+        {"field": "income_annual", "op": "<=", "value": 48000, "label": {"en": "family income up to ₹48,000/year", "hi": "पारिवारिक आय ₹48,000 प्रति वर्ष तक"}},
+        {"field": "is_govt_employee", "op": "==", "value": false, "label": {"en": "not a government employee/pensioner", "hi": "सरकारी कर्मचारी/पेंशनर नहीं"}},
+        {
+          "any": [
+            {"field": "age", "op": ">=", "value": 58, "label": {"en": "aged 58+ (old-age pension)", "hi": "उम्र 58+ (वृद्धावस्था पेंशन)"}},
+            {
+              "all": [
+                {"field": "gender", "op": "==", "value": "female", "label": {"en": "woman", "hi": "महिला"}},
+                {"field": "age", "op": ">=", "value": 55, "label": {"en": "aged 55+", "hi": "उम्र 55+"}}
+              ],
+              "label": {"en": "woman aged 55+ (old-age pension)", "hi": "55+ उम्र की महिला (वृद्धावस्था पेंशन)"}
+            },
+            {"field": "marital_status", "op": "in", "value": ["widow", "divorced", "abandoned"], "label": {"en": "widow/divorced/abandoned (Ekal Nari)", "hi": "विधवा/तलाकशुदा/परित्यक्ता (एकल नारी)"}},
+            {"field": "disability", "op": "==", "value": true, "label": {"en": "40%+ disability (Vishesh Yogyajan)", "hi": "40%+ दिव्यांगता (विशेष योग्यजन)"}}
+          ],
+          "label": {"en": "falls in a pension category", "hi": "पेंशन श्रेणी में आते हैं"}
+        }
+      ],
+      "documents": [
+        {"id": "jan_aadhaar"}, {"id": "aadhaar"}, {"id": "bank_passbook"},
+        {"id": "age_proof", "when": {"field": "age", "op": ">=", "value": 55}},
+        {"id": "death_certificate", "when": {"field": "marital_status", "op": "==", "value": "widow"}},
+        {"id": "divorce_proof", "when": {"field": "marital_status", "op": "in", "value": ["divorced", "abandoned"]}},
+        {"id": "disability_certificate", "when": {"field": "disability", "op": "==", "value": true}}
+      ]
+    }
+  ]
+}
