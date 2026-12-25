@@ -396,9 +396,9 @@ def _render(packs: list[dict[str, Any]], size: float) -> tuple[bytes, int]:
     writer.close()
     doc = fitz.open("pdf", buf.getvalue())
     for page in doc:
-        footer = f"Saarthi readiness pack (Hindi + English) - not a government form - page {page.number + 1}/{doc.page_count}"
+        footer = f"Scheme Saathi readiness pack (Hindi + English) - not a government form - page {page.number + 1}/{doc.page_count}"
         page.insert_text((40, mediabox.height - 22), footer, fontsize=7, fontname="helv", color=(0.45, 0.45, 0.45))
-    doc.set_metadata({"title": f"Saarthi - {TEXT['title']['en']} / {TEXT['title']['hi']}", "creator": "Saarthi", "producer": "PyMuPDF"})
+    doc.set_metadata({"title": f"Scheme Saathi - {TEXT['title']['en']} / {TEXT['title']['hi']}", "creator": "Saarthi", "producer": "PyMuPDF"})
     data = doc.tobytes(garbage=3, deflate=True)
     doc.close()
     return data, max_per_lang

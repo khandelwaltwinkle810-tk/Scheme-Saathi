@@ -13,7 +13,7 @@ import uuid
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Saarthi scripted demo personas")
+    parser = argparse.ArgumentParser(description="Scheme Saathi scripted demo personas")
     parser.add_argument("--provider", help="override LLM_PROVIDER (gemini | groq | ollama | offline)")
     parser.add_argument("--persona", help="run only this persona key (farmer | widow | family)")
     parser.add_argument("-q", "--quiet", action="store_true", help="hide the conversation transcript")

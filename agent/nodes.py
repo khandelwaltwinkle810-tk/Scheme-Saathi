@@ -46,7 +46,7 @@ UI_TEXT = {
         "hi": "ठीक है - बताइए क्या सुधारना है (जैसे 'मेरी उम्र 46 है'), या **Review and edit** पैनल में जानकारी बदलें।",
     },
     "pack_ready": {
-        "en": "Your **Application Readiness Pack** is ready. Download the PDF, save it as text or share it on WhatsApp from the **Readiness Pack** panel. Saarthi has not submitted anything — take the pack and your original documents to the nearest e-Mitra kiosk, where the operator will help you apply with your consent.",
+        "en": "Your **Application Readiness Pack** is ready. Download the PDF, save it as text or share it on WhatsApp from the **Readiness Pack** panel. Scheme Saathi has not submitted anything — take the pack and your original documents to the nearest e-Mitra kiosk, where the operator will help you apply with your consent.",
         "hi": "आपका **आवेदन तैयारी पैक** तैयार है। **Readiness Pack** पैनल से PDF डाउनलोड करें, टेक्स्ट सेव करें या WhatsApp पर भेजें। सारथी ने कहीं भी आवेदन जमा नहीं किया है - यह पैक और अपने मूल दस्तावेज़ लेकर नजदीकी ई-मित्र कियोस्क जाएँ, वहाँ ऑपरेटर आपकी सहमति से आवेदन में मदद करेंगे।",
     },
     "pack_failed": {
